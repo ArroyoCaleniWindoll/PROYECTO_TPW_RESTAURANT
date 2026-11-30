@@ -7,7 +7,7 @@ formulario.addEventListener('submit', evento => {
   const usuario = document.getElementById('usuario').value.trim();
   const clave = document.getElementById('clave').value;
   const error = document.getElementById('login-error');
-  if (usuario !== rol || clave !== rol + '123') {
+  if (usuario !== "admin" || clave !== "admin123") {
     error.textContent = 'Usuario o contraseña de demostración incorrectos.';
     return;
   }
