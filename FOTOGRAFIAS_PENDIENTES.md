@@ -1,0 +1,1 @@
+Las 12 fotografías proporcionadas están en img/ con nombres descriptivos para asignación manual. No se asignaron en productos.json, según indicación. Productos con fotografía asignada: 15; sin fotografía asignada: 90.

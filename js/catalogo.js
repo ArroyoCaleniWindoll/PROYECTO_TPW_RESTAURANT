@@ -25,6 +25,8 @@ const Catalogo = {
     if (!Array.isArray(productos)) throw new Error('Catálogo inválido.');
     return productos;
   },
+  // Fotografía neutral local; nunca atribuir la imagen de otro plato.
+  imagenReferencial() { return 'img/foto-pendiente.svg'; },
   error() {
     document.getElementById('estado').textContent = 'No se pudo cargar la carta. Abre el proyecto con Live Server y comprueba data/productos.json.';
   },
@@ -47,13 +49,19 @@ const Catalogo = {
       const grilla = this.elemento('div', undefined, 'dish-grid');
       productos.filter(producto => producto.categoria === categoria).forEach(producto => {
         const tarjeta = this.elemento('article', undefined, 'dish-card');
-        if (producto.imagen) {
-          const imagen = this.elemento('img');
-          imagen.src = producto.imagen;
-          imagen.alt = producto.nombre;
-          imagen.loading = 'lazy';
-          tarjeta.append(imagen);
-        }
+        const imagen = this.elemento('img');
+        const tieneFotoPropia = Boolean(producto.imagen);
+        imagen.src = tieneFotoPropia ? producto.imagen : this.imagenReferencial(producto);
+        imagen.alt = tieneFotoPropia ? producto.nombre : 'Fotografía pendiente para ' + producto.nombre;
+        imagen.loading = 'lazy';
+        imagen.decoding = 'async';
+        imagen.addEventListener('error', () => {
+          if (imagen.dataset.fallbackAplicado) return;
+          imagen.dataset.fallbackAplicado = 'true';
+          imagen.src = this.imagenReferencial(producto);
+        });
+        tarjeta.append(imagen);
+        if (!tieneFotoPropia) tarjeta.classList.add('dish-card-reference');
         const cuerpo = this.elemento('div', undefined, 'dish-body');
         cuerpo.append(this.elemento('p', producto.grupo, 'eyebrow'));
         cuerpo.append(this.elemento('h3', producto.nombre));

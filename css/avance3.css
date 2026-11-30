@@ -37,3 +37,221 @@ button:disabled { opacity: .6; cursor: not-allowed; }
 .nav-login { white-space: nowrap; background: transparent; color: var(--color-primary); border: 1px solid currentColor; }
 .nav-login:hover { background: var(--color-primary); color: #fff; }
 @media (max-width: 700px) { .admin-form-grid { grid-template-columns: 1fr; } .admin-image-field { grid-column: auto; } .admin-add-form { padding: 16px; } }
+
+
+/* ================================================================
+   IDENTIDAD CAMPESTRE — LA CABAÑA DE DON VÍCTOR
+   Capa visual añadida sobre los estilos originales del proyecto.
+   ================================================================ */
+:root {
+  --color-primary: #3b2417;
+  --color-secondary: #e6c98d;
+  --color-background: #ead9b7;
+  --color-text: #34251b;
+  --color-muted: #756047;
+  --color-accent: #a65c25;
+  --color-border: #c8ad83;
+  --font-body: "Trebuchet MS", Arial, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --radius: 12px;
+}
+
+html { scroll-padding-top: 100px; }
+body {
+  background-color: #d8bd91;
+  background-image: linear-gradient(rgba(239, 225, 198, .91), rgba(239, 225, 198, .91)), url('../img/textura-madera.jpg');
+  background-attachment: fixed;
+  color: var(--color-text);
+}
+
+.site-header {
+  background-color: #3a2114;
+  background-image: linear-gradient(180deg, rgba(32, 17, 10, .82), rgba(61, 35, 20, .9)), url('../img/textura-madera.jpg');
+  border-bottom: 3px solid #bd8747;
+  box-shadow: 0 5px 18px rgba(35, 19, 9, .28);
+}
+.nav-wrap { min-height: 82px; }
+.brand, .desktop-nav a { color: #f5e7c9; }
+.brand-symbol { color: #d9b36e; }
+.brand small { color: #d8bd91; }
+.desktop-nav a { font-weight: 600; transition: color .2s, background .2s; }
+.desktop-nav a:hover, .desktop-nav a[aria-current] { color: #f1c477; text-decoration: none; }
+.desktop-nav a[aria-current] { border-bottom-color: #d69a4d; }
+.mobile-nav summary { color: #f5e7c9; }
+.mobile-nav nav {
+  background-color: #3b2417;
+  background-image: linear-gradient(rgba(42, 23, 13, .92), rgba(42, 23, 13, .92)), url('../img/textura-madera.jpg');
+  border-color: #95643b;
+}
+.mobile-nav nav a { color: #f5e7c9; }
+.nav-login { color: #f4e4c2; border-color: #c39a5c; background: rgba(20, 46, 27, .72); }
+.nav-login:hover { color: #fff; background: #52663a; }
+.nav-reserve { background: linear-gradient(#d69a4d, #a75d27); color: #24160e; border: 1px solid #e6bf7c; }
+.nav-reserve:hover { background: #e2ad61; color: #24160e; }
+
+.hero { min-height: min(790px, calc(100svh - 82px)); background: #25170f; }
+.hero::after {
+  background: linear-gradient(90deg, rgba(24, 15, 9, .88), rgba(24, 15, 9, .63) 48%, rgba(24, 15, 9, .12)), linear-gradient(0deg, rgba(20, 12, 7, .24), transparent 45%);
+}
+.hero h1 { color: #fff0d1; text-shadow: 0 3px 16px rgba(0,0,0,.38); }
+.hero .eyebrow { color: #e7c17e; }
+.hero-copy { color: #f4e6cb; }
+.hero .button:not(.outline) { background: linear-gradient(#d59a4c, #a65d27); color: #2c1b10; border: 1px solid #f0c982; }
+.hero .button.outline { border-color: #ead1a3; color: #fff3dc; }
+.scroll-link { color: #f1d8a8; }
+.ribbon {
+  background-color: #422818;
+  background-image: linear-gradient(rgba(48, 27, 15, .84), rgba(48, 27, 15, .84)), url('../img/textura-madera.jpg');
+  color: #f3dfb8;
+  border-block: 1px solid #9c7041;
+}
+
+main { background: rgba(244, 232, 207, .78); }
+.section { position: relative; }
+.section.soft {
+  background-color: #dce0c8;
+  background-image: linear-gradient(rgba(224, 226, 204, .94), rgba(224, 226, 204, .94)), url('../img/textura-madera.jpg');
+  border-block: 1px solid #b5a77d;
+}
+.page-intro {
+  width: 100%; max-width: none;
+  padding: 62px max(24px, calc((100% - var(--container)) / 2)) 38px;
+  background: linear-gradient(135deg, rgba(250, 240, 216, .98), rgba(231, 211, 174, .96));
+  border-bottom: 1px solid #c7a97a;
+}
+.page-intro h1 { color: #4a2d1b; }
+h1, h2, h3, .footer-title { text-wrap: balance; }
+h2 { color: #4b2d1b; }
+h3 { color: #4c301e; }
+.eyebrow { color: #98602d; }
+.lead, .features p, .small-note, .catalog-note { color: #725b41; }
+
+.button {
+  border-radius: 7px;
+  background: linear-gradient(180deg, #b97435, #8d4b22);
+  border: 1px solid #d7a05b;
+  box-shadow: 0 3px 0 #62351d, 0 5px 12px rgba(53, 31, 16, .14);
+  color: #fff5df;
+  letter-spacing: .015em;
+}
+.button:hover { background: linear-gradient(180deg, #c98542, #995425); color: #fff; }
+.button.dark { background: linear-gradient(180deg, #566d3e, #354a2a); border-color: #83966a; box-shadow: 0 3px 0 #27351e; }
+.text-link { color: #68401f; border-color: #9d6b3d; }
+
+.dish-card {
+  background: #fbf1dc;
+  border: 1px solid #c6a77a;
+  border-radius: 10px;
+  box-shadow: 0 7px 18px rgba(69, 43, 20, .12);
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.dish-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(69, 43, 20, .2); }
+.dish-card img { height: 230px; background: #d7c19a; }
+.dish-body { padding: 22px; }
+.dish-body h3 { font-size: 1.45rem; }
+.dish-body p { color: #725b41; }
+.dish-body .eyebrow { color: #9a622d; }
+.price { color: #8f4b20; font-weight: 800; }
+.dish-card-reference img { filter: saturate(.9); }
+.dish-card-reference .dish-body::after {
+  content: "Fotografía referencial";
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: #eee0c4;
+  color: #795e3d;
+  font-size: .68rem;
+  letter-spacing: .02em;
+}
+.category-nav a {
+  border-radius: 6px;
+  border: 1px solid #ad875a;
+  background: #f8ecd3;
+  color: #58381f;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(60, 36, 18, .08);
+}
+.category-nav a:hover { background: #4c6338; color: #fff4dd; }
+.catalog-section { border-bottom: 2px dashed #c3a477; }
+.catalog-section > h2 { display: inline-block; padding-bottom: 10px; border-bottom: 2px solid #9a6b3d; }
+
+.editorial-photo, .feature-band img, .gallery-item a { border-radius: 10px; border: 4px solid #f7ebd1; box-shadow: 0 8px 22px rgba(56, 35, 18, .2); }
+.features article { border-top: 2px solid #a98b61; }
+.feature-number { color: #9b5d2b; }
+.gallery-item span { background: rgba(53, 35, 20, .9); border: 1px solid #d6b77f; border-radius: 5px; }
+.contact-form, .order-summary, .admin-add-form, .map-placeholder, .menu-group {
+  background: #faf0dc;
+  border: 1px solid #c9ad80;
+  border-radius: 10px;
+  box-shadow: 0 7px 18px rgba(69, 43, 20, .1);
+}
+.form-field input, .form-field select, .form-field textarea {
+  background: #fffaf0;
+  border: 1px solid #b99b70;
+  border-radius: 5px;
+}
+.map-placeholder { background: #e3e2c9; }
+
+.site-footer {
+  background-color: #352014;
+  background-image: linear-gradient(rgba(37, 21, 12, .88), rgba(37, 21, 12, .92)), url('../img/textura-madera.jpg');
+  border-top: 4px solid #a97642;
+  color: #f2e3c5;
+}
+.footer-grid h2 { color: #e4bd79; }
+.footer-grid p:not(.footer-title) { color: #ddc9a8; }
+.footer-bottom { border-color: #765233; color: #d7c09a; }
+.footer-title { color: #f5e6c8; }
+
+/* Panel y tablas conservan legibilidad con la nueva identidad. */
+.admin-add-form { background: #f8edd6; }
+.admin-delete { border-radius: 5px; background: #8c3528; }
+table { background: #fff7e8; border-color: #c9ad80; }
+th { background: #4a2c1b; color: #f8e9c9; }
+td { border-color: #d4bd98; }
+pre { background: #e9dcc0; border: 1px solid #c8ad83; }
+.order-summary { background: #f8edd6; }
+.order-line { border-color: #d1b990; }
+
+@media (max-width: 760px) {
+  .page-intro { padding: 46px 20px 28px; }
+  .nav-wrap { gap: 12px; }
+  .nav-login { display: none; }
+  .hero { min-height: 620px; }
+  .dish-card img { height: 215px; }
+  body { background-attachment: scroll; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dish-card { transition: none; }
+}
+
+/* Refinamiento visual: cabaña tradicional, materiales usados con moderación. */
+:root { --color-primary:#3a281b; --color-secondary:#d7b978; --color-background:#f5f0e5; --color-text:#2d281f; --color-muted:#70634f; --color-accent:#9b542d; --color-border:#ded3bd; --radius:14px; --container:1200px; }
+body { background:#f5f0e5; background-image:radial-gradient(ellipse at 15% 20%,rgba(133,153,96,.08),transparent 35%),radial-gradient(ellipse at 90% 70%,rgba(170,115,63,.07),transparent 30%); background-attachment:scroll; }
+.site-header { background-image:linear-gradient(180deg,rgba(47,32,21,.97),rgba(65,45,29,.97)),url(../img/textura-madera.jpg); border-bottom:3px solid #b88a4c; }
+.nav-wrap { min-height:78px; } .brand,.desktop-nav a {color:#f7efdf}.brand-symbol{color:#d8b879}.brand small{color:#dfc99f}
+.desktop-nav a {font-size:.84rem; transition:color .2s,border-color .2s}.desktop-nav a:hover,.desktop-nav a[aria-current]{color:#e5c27f;text-decoration:none}.desktop-nav a[aria-current]{border-color:#d8ad67}
+main { background:transparent; } .section.soft {background-image:linear-gradient(135deg,rgba(233,234,219,.97),rgba(238,234,223,.97)),url(../img/textura-madera.jpg); border-block:1px solid #d4d1b8}
+.page-intro {background:linear-gradient(120deg,#f3ead8,#eee5d3); border-bottom:1px solid #ded0b4; position:relative; overflow:hidden}
+.page-intro:after {content:"";position:absolute;width:180px;height:180px;right:7%;top:-95px;border:1px solid rgba(117,103,66,.2);border-radius:50%;box-shadow:0 0 0 18px rgba(117,103,66,.04),0 0 0 38px rgba(117,103,66,.035)}
+h1,h2,h3,.footer-title {text-wrap:balance} .eyebrow{letter-spacing:.18em}
+.button {border-radius:6px;box-shadow:0 2px 0 #633b23,0 6px 14px rgba(50,34,19,.12)} .button:focus-visible,.category-nav a:focus-visible{outline:3px solid #69804f;outline-offset:3px}
+.hero {min-height:min(760px,calc(100svh - 78px));}.hero::after {background:linear-gradient(90deg,rgba(28,22,14,.84),rgba(31,23,15,.52) 53%,rgba(26,19,13,.08)),linear-gradient(0deg,rgba(20,16,10,.3),transparent 50%)}
+.ribbon {background:linear-gradient(90deg,#3c2b1c,#51402b,#3c2b1c); border-block:1px solid #9d7847}
+.dish-card,.contact-form,.order-summary,.admin-add-form,.menu-group {background:#fffdf7; border-color:#e1d7c5; box-shadow:0 5px 18px rgba(65,48,28,.08)}
+.dish-card {border-radius:10px; transition:transform .22s,box-shadow .22s}.dish-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(65,48,28,.15)}.dish-card img{height:250px;object-fit:cover;background:#e9e2d2}
+.dish-card-reference img {filter:saturate(.84)} .dish-card-reference .dish-body::after {content:"Imagen pendiente";display:inline-block;margin-top:10px;padding:4px 9px;border-radius:3px;background:#efe9db;color:#75664e;font-size:.7rem;letter-spacing:.03em}
+.category-nav{position:sticky;top:78px;z-index:5;padding:12px 0;background:rgba(245,240,229,.96);backdrop-filter:blur(8px)}.category-nav a{border-radius:4px;background:#fffdf7;border-color:#c9b999}.category-nav a:hover{background:#40533a}.catalog-section{border-bottom:1px solid #d4c8b1}.catalog-section>h2{border-bottom:2px solid #a96d3d;padding-bottom:12px}
+.gallery-item img{transition:transform .4s}.gallery-item a:hover img{transform:scale(1.04)}.gallery-item a{background:#ded2bb}.editorial-photo,.feature-band img,.gallery-item a{box-shadow:0 8px 22px rgba(56,42,25,.16)}
+.site-footer{background-image:linear-gradient(rgba(47,34,22,.95),rgba(47,34,22,.97)),url(../img/textura-madera.jpg);border-top:4px solid #a87942}.footer-grid h2{color:#dfbf80}.footer-bottom{border-color:#6b5136}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:3px solid rgba(94,117,67,.32);border-color:#5e7543}
+@media(max-width:760px){.category-nav{top:78px;overflow-x:auto;flex-wrap:nowrap}.category-nav a{white-space:nowrap}.dish-card img{height:225px}.page-intro:after{right:-95px;top:-95px}.site-header{background-image:linear-gradient(180deg,rgba(47,32,21,.98),rgba(65,45,29,.98)),url(../img/textura-madera.jpg)}}
+
+/* Ambiente cálido con luz y vegetación muy sutiles. */
+body{background-image:radial-gradient(ellipse 460px 260px at 8% 5%,rgba(226,181,99,.14),transparent 72%),radial-gradient(ellipse 420px 300px at 94% 28%,rgba(92,121,68,.10),transparent 74%),radial-gradient(ellipse 540px 320px at 65% 92%,rgba(181,119,56,.08),transparent 72%);background-attachment:fixed}
+.hero:before{content:"✦";position:absolute;right:9%;top:13%;font-size:2rem;color:rgba(238,203,136,.72);text-shadow:0 0 18px rgba(255,213,139,.78);animation:cabin-glow 3.8s ease-in-out infinite alternate;z-index:1;pointer-events:none}
+@keyframes cabin-glow{to{opacity:.38;text-shadow:0 0 32px rgba(255,213,139,.95)}}
+.nav-account{white-space:nowrap;background:#52623a;border-color:#a0ad7d;color:#fff8e8}.nav-account:hover{background:#647747;color:#fff}
+@media(max-width:760px){body{background-attachment:scroll}}
+@media(prefers-reduced-motion:reduce){.hero:before{animation:none}}

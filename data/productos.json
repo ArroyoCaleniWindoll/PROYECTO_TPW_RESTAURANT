@@ -61,7 +61,7 @@
     "categoria": "Desayunos",
     "grupo": "Segundos",
     "precio": 14.0,
-    "imagen": ""
+    "imagen": "img/picante-carne.png"
   },
   {
     "id": 9,
@@ -77,7 +77,7 @@
     "categoria": "Desayunos",
     "grupo": "Segundos",
     "precio": 14.0,
-    "imagen": ""
+    "imagen": "img/tortilla-verdura.png"
   },
   {
     "id": 11,
@@ -85,7 +85,7 @@
     "categoria": "Desayunos",
     "grupo": "Segundos",
     "precio": 14.0,
-    "imagen": ""
+    "imagen": "img/arroz-cubana.png"
   },
   {
     "id": 12,
@@ -109,7 +109,7 @@
     "categoria": "Desayunos",
     "grupo": "Panes",
     "precio": 12.0,
-    "imagen": ""
+    "imagen": "img/pan-chicharron.png"
   },
   {
     "id": 15,
@@ -117,7 +117,7 @@
     "categoria": "Desayunos",
     "grupo": "Panes",
     "precio": 6.0,
-    "imagen": ""
+    "imagen": "img/pan-huevo.png"
   },
   {
     "id": 16,
@@ -125,7 +125,7 @@
     "categoria": "Desayunos",
     "grupo": "Panes",
     "precio": 5.0,
-    "imagen": ""
+    "imagen": "img/pan-camote.png"
   },
   {
     "id": 17,
@@ -133,7 +133,7 @@
     "categoria": "Desayunos",
     "grupo": "Panes",
     "precio": 5.0,
-    "imagen": ""
+    "imagen": "img/pan-relleno.png"
   },
   {
     "id": 18,
@@ -141,7 +141,7 @@
     "categoria": "Desayunos",
     "grupo": "Panes",
     "precio": 8.0,
-    "imagen": ""
+    "imagen": "img/pan-tortilla.png"
   },
   {
     "id": 19,
@@ -149,7 +149,7 @@
     "categoria": "Desayunos",
     "grupo": "Panes",
     "precio": 5.0,
-    "imagen": ""
+    "imagen": "img/pan-aceituna.png"
   },
   {
     "id": 20,
@@ -157,7 +157,7 @@
     "categoria": "Desayunos",
     "grupo": "Tamales",
     "precio": 12.0,
-    "imagen": ""
+    "imagen": "img/tamal-pollo.png"
   },
   {
     "id": 21,
@@ -165,7 +165,7 @@
     "categoria": "Desayunos",
     "grupo": "Tamales",
     "precio": 12.0,
-    "imagen": ""
+    "imagen": "img/tamal-pollo.png"
   },
   {
     "id": 22,
@@ -237,7 +237,7 @@
     "categoria": "Almuerzos",
     "grupo": "Conejo",
     "precio": 39.0,
-    "imagen": ""
+    "imagen": "img/chicharron-conejo.png"
   },
   {
     "id": 31,
@@ -333,7 +333,7 @@
     "categoria": "Almuerzos",
     "grupo": "Carnes",
     "precio": 40.0,
-    "imagen": ""
+    "imagen": "img/lomo-saltado.png"
   },
   {
     "id": 43,
@@ -356,7 +356,7 @@
     "nombre": "Medio cuy · Picante",
     "categoria": "Almuerzos",
     "grupo": "Cuy",
-    "precio": null,
+    "precio": 35.0,
     "imagen": ""
   },
   {
@@ -372,7 +372,7 @@
     "nombre": "Medio cuy · Frito",
     "categoria": "Almuerzos",
     "grupo": "Cuy",
-    "precio": null,
+    "precio": 35.0,
     "imagen": ""
   },
   {
@@ -388,7 +388,7 @@
     "nombre": "Medio cuy · Chactado",
     "categoria": "Almuerzos",
     "grupo": "Cuy",
-    "precio": null,
+    "precio": 35.0,
     "imagen": ""
   },
   {
@@ -404,7 +404,7 @@
     "nombre": "Medio cuy · Chicharrón",
     "categoria": "Almuerzos",
     "grupo": "Cuy",
-    "precio": null,
+    "precio": 35.0,
     "imagen": ""
   },
   {
