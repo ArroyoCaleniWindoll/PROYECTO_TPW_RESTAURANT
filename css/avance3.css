@@ -22,3 +22,18 @@ button:disabled { opacity: .6; cursor: not-allowed; }
   .order-summary { padding: 20px; }
   .order-line { align-items: flex-start; flex-direction: column; }
 }
+
+
+/* Panel de administración del catálogo */
+.admin-add-form { margin: 24px 0; padding: 24px; border: 1px solid #d9e2dc; border-radius: 16px; background: #f8faf8; }
+.admin-add-form h2 { margin-top: 0; margin-bottom: 18px; }
+.admin-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+.admin-image-field { grid-column: 1 / -1; }
+.admin-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 20px 0; }
+#estado-guardado { font-size: .92rem; color: #23633f; }
+#estado-guardado.pending { color: #9a5b10; }
+.admin-delete { padding: 8px 12px; border: 0; border-radius: 8px; background: #a83232; color: #fff; cursor: pointer; font: inherit; }
+.admin-delete:hover { background: #842626; }
+.nav-login { white-space: nowrap; background: transparent; color: var(--color-primary); border: 1px solid currentColor; }
+.nav-login:hover { background: var(--color-primary); color: #fff; }
+@media (max-width: 700px) { .admin-form-grid { grid-template-columns: 1fr; } .admin-image-field { grid-column: auto; } .admin-add-form { padding: 16px; } }

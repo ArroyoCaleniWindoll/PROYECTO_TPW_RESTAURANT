@@ -11,6 +11,14 @@ const Catalogo = {
     return nodo;
   },
   async cargar() {
+    // Si el administrador guardó cambios en este navegador, usar ese catálogo.
+    try {
+      const guardado = localStorage.getItem('catalogo-admin');
+      if (guardado) {
+        const productosLocales = JSON.parse(guardado);
+        if (Array.isArray(productosLocales)) return productosLocales;
+      }
+    } catch (_) { /* continúa con el JSON original */ }
     const respuesta = await fetch('data/productos.json');
     if (!respuesta.ok) throw new Error('No se pudo cargar el catálogo.');
     const productos = await respuesta.json();

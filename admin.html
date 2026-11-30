@@ -42,21 +42,34 @@
           <a href="galeria.html">Galería</a>
           <a href="eventos.html">Eventos</a>
           <a href="contacto.html">Contacto</a>
+            <a href="login-admin.html">Iniciar sesión</a>
         </nav>
       </details>
+      <a class="button nav-login" href="login-admin.html">Iniciar sesión</a>
       <a class="button nav-reserve" href="contacto.html">Reservar mesa ↗</a>
     </div>
   </header>
 
   <main id="contenido">
     <section class="page-intro container">
-      <p class="eyebrow">ADMINISTRACIÓN · SOLO VISTA PREVIA</p>
-      <h1>Datos del catálogo</h1>
-      <p class="lead">Lectura del mismo JSON utilizado en la carta. En este avance no se pueden registrar, editar ni
-        eliminar productos.</p><button id="salir" class="button dark" type="button">Cerrar sesión</button>
+      <p class="eyebrow">ADMINISTRACIÓN · GESTIÓN DEL CATÁLOGO</p>
+      <h1>Panel de productos</h1>
+      <p class="lead">Añade productos, elimina registros y guarda los cambios de tu catálogo.</p><button id="salir" class="button dark" type="button">Cerrar sesión</button>
     </section>
     <section id="zona-admin" class="section container" hidden>
       <p id="estado" role="status">Cargando datos…</p>
+      <form id="form-producto" class="admin-add-form">
+        <h2>＋ Añadir producto</h2>
+        <div class="admin-form-grid">
+          <div class="form-field"><label for="producto-nombre">Nombre</label><input id="producto-nombre" required maxlength="100" placeholder="Nombre del producto"></div>
+          <div class="form-field"><label for="producto-categoria">Categoría</label><select id="producto-categoria" required><option value="Desayunos">Desayunos</option><option value="Almuerzos">Almuerzos</option><option value="Bebidas">Bebidas</option><option value="Menú del día">Menú del día</option></select></div>
+          <div class="form-field"><label for="producto-grupo">Grupo</label><input id="producto-grupo" required maxlength="60" placeholder="Ej. Caldos, Chancho, Gaseosas"></div>
+          <div class="form-field"><label for="producto-precio">Precio (S/)</label><input id="producto-precio" type="number" min="0" step="0.01" placeholder="Vacío = consultar"></div>
+          <div class="form-field admin-image-field"><label for="producto-imagen">Ruta de imagen (opcional)</label><input id="producto-imagen" maxlength="200" placeholder="img/nombre.jpg"></div>
+        </div>
+        <button class="button dark" type="submit">＋ Añadir a la tabla</button>
+      </form>
+      <div class="admin-actions"><button id="guardar-cambios" class="button dark" type="button">💾 Guardar cambios</button><span id="estado-guardado" role="status">Cambios pendientes de guardar</span></div>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Catálogo administrativo">
         <table>
           <caption>Productos y bebidas del restaurante</caption>
@@ -68,15 +81,13 @@
               <th scope="col">Grupo</th>
               <th scope="col">Precio</th>
               <th scope="col">Imagen</th>
+              <th scope="col">Acciones</th>
             </tr>
           </thead>
           <tbody id="datos-admin"></tbody>
         </table>
       </div>
-      <h2>JSON en crudo</h2>
-      <pre id="json-preview"></pre>
-      <p>Para el proyecto final: autenticación real, registro de alimentos y gestión de pedidos/delivery. No
-        implementados aquí.</p>
+      <p class="small-note">Los cambios se guardan en este navegador. Para sincronizarlos con todos los dispositivos o modificar el archivo JSON del servidor se necesitaría un backend.</p>
     </section>
   </main>
 
