@@ -5,7 +5,7 @@
     "categoria": "Desayunos",
     "grupo": "Chicharrones",
     "precio": 35.0,
-    "imagen": ""
+    "imagen": "img/chicharron desayuno.jpg"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "categoria": "Desayunos",
     "grupo": "Chicharrones",
     "precio": 65.0,
-    "imagen": ""
+    "imagen": "img/chicharron medio.jpg"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "categoria": "Desayunos",
     "grupo": "Chicharrones",
     "precio": 120.0,
-    "imagen": ""
+    "imagen": "img/chicharron 1kg.jpg"
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "categoria": "Desayunos",
     "grupo": "Caldos",
     "precio": 15.0,
-    "imagen": ""
+    "imagen": "img/caldo_gallina.png"
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "categoria": "Desayunos",
     "grupo": "Caldos",
     "precio": 20.0,
-    "imagen": ""
+    "imagen": "img/patasca.png"
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "categoria": "Desayunos",
     "grupo": "Caldos",
     "precio": 22.0,
-    "imagen": ""
+    "imagen": "img/gallinaPresa.png"
   },
   {
     "id": 7,
@@ -172,7 +172,7 @@
     "nombre": "Chancho al palo",
     "categoria": "Almuerzos",
     "grupo": "Chancho",
-    "precio": null,
+    "precio": 60.0,
     "imagen": "img/palo.jpg"
   },
   {
@@ -180,15 +180,15 @@
     "nombre": "Chancho al palo familiar",
     "categoria": "Almuerzos",
     "grupo": "Chancho",
-    "precio": null,
-    "imagen": ""
+    "precio": 130.0,
+    "imagen": "img/chanchoFamiliar.png"
   },
   {
     "id": 24,
     "nombre": "Chancho a la caja china",
     "categoria": "Almuerzos",
     "grupo": "Chancho",
-    "precio": null,
+    "precio": 60.0,
     "imagen": "img/caja.jpg"
   },
   {
